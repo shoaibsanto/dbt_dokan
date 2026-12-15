@@ -56,6 +56,7 @@ dokan/
 │   │   └── stg_orders.sql
 │   ├── marts/              # business-facing tables
 │   │   ├── _marts.yml      # documentation + tests
+│   │   ├── daily_sales.sql
 │   │   ├── dim_customers.sql
 │   │   └── fct_orders.sql
 │   └── docs.md             # reusable doc blocks (e.g. order status)
@@ -78,6 +79,7 @@ dokan/
 | Staging | `stg_orders`         | view            | Typed orders, lower-cased status, **latest record per `order_id`** kept (handles re-delivered rows). |
 | Marts   | `fct_orders`         | table           | One row per order, enriched with customer name and district. |
 | Marts   | `dim_customers`      | table           | One row per customer with division, delivery days, first order date, total orders and total spend (**delivered orders only**). |
+| Marts   | `daily_sales`        | table           | Daily delivered-order count and revenue, with revenue split by payment method (bKash, Nagad, COD, card). |
 | Seed    | `district_divisions` | table           | Static mapping from district to division and expected delivery days. |
 
 ### Order status values
