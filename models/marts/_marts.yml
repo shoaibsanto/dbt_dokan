@@ -1,0 +1,27 @@
+version: 2
+
+models:
+  - name: fct_orders
+    description: "প্রতিটা order এক সারি। সাথে ক্রেতার নাম আর জেলা জোড়া আছে।"
+    columns:
+      - name: order_id
+        description: "Order-এর নম্বর। প্রতি সারিতে আলাদা।"
+        data_tests:
+          - unique
+          - not_null
+      - name: amount_taka
+        description: "Order-এর দাম, টাকায়। বাতিল order-এ ফাঁকা থাকে।"
+        
+      - name: status
+        description: "{{ doc('order_status') }}"
+
+  - name: dim_customers
+    description: "প্রতিটা ক্রেতা এক সারি। মোট order আর মোট খরচ শুধু delivered order ধরে গোনা।"
+    columns:
+      - name: customer_id
+        description: "ক্রেতার নম্বর।"
+        data_tests:
+          - unique
+          - not_null
+      - name: total_spent_taka
+        description: "delivered order-গুলোর দামের যোগফল।"

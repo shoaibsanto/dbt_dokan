@@ -1,0 +1,14 @@
+order_id,customer_id,order_date,status,payment_method,amount_taka
+1001,1,2026-11-20,delivered,bkash,1250
+1002,2,2026-11-20, Delivered,cod,890
+1003,1,2026-11-21,DELIVERED,bkash,430
+1004,3,2026-11-21,cancelled,nagad,
+1005,4,2026-11-22,delivered,card,2400
+1006,2,2026-11-22,Returned,cod,890
+1007,5,2026-11-23,delivered,nagad,1575
+1007,5,2026-11-23,delivered,nagad,1575
+1008,3,2026-11-24,delivered,bkash,640
+1009,1,2026-11-25,pending,cod,1990
+1010,6,2026-11-25,delivered,bkash,3100
+1011,4,2026-11-26, CANCELLED ,card,
+1012,5,2026-11-26,delivered,cod,720
